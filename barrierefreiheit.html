@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Barrierefreiheitserklärung – Assistancy</title>
+  <link rel="icon" href="AssistancyLogoVer4.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -12,15 +13,17 @@
   <a href="#main-content" class="skip-link">Direkt zum Hauptinhalt springen</a>
 
   <header>
-    <a href="index.html" class="brand">Assistancy</a>
-    <nav aria-label="Hauptnavigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="index.html#download">Download</a></li>
-        <li><button type="button" id="signin-btn" class="btn-outline">Sign in</button></li>
-      </ul>
-    </nav>
+    <div class="header-inner">
+      <a href="index.html" class="brand">Assistancy</a>
+      <nav aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#download">Download</a></li>
+          <li><button type="button" id="signin-btn" class="btn-outline">Sign in</button></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="main-content">
@@ -30,7 +33,7 @@
 
     <section>
       <h2>1. Einleitung und Geltungsbereich</h2>
-      <p>Das Team von Assistancy bemüht sich stets, seine Website gemäß dem Web-Zugänglichkeits-Gesetz und dem Barrierefreiheitsgesetz WCAG 2.2 AA konform zu gestalten. Der Geltungsbereich der Barrirerefreiehhitserklärung beschränkt sich hierbei auf www.assistancy.at (nur als Beispiel) und die dazugehörigen Unterseiten auf unserer Website.</p>
+      <p>Das Team von Assistancy bemüht sich stets, seine Website gemäß dem Web-Zugänglichkeits-Gesetz und dem Barrierefreiheitsgesetz WCAG 2.2 AA konform zu gestalten. Der Geltungsbereich der Barrierefreiheitserklärung beschränkt sich hierbei auf www.assistancy.at (nur als Beispiel) und die dazugehörigen Unterseiten auf unserer Website.</p>
     </section>
 
     <section>
@@ -40,7 +43,7 @@
 
     <section>
       <h2>3. Nicht barrierefreie Inhalte</h2>
-      <p>Zum Zeitpunkt des 05.12.2026 sind uns keine nicht-barrierefreie Inhalte bekannt. Sollte Ihnen dennoch die Navigation auf unserer Website erschwert sein, bitten wir Sie unverzüglich <a href="impressum.html">Kontakt</a> mit uns aufzunehmen und dieses Problem zu melden. Wir appellieren ebenfalls, Verbesserungsvorschläge und Feedback bezüglich der Barrierefreiheit uns zukommen zu lassen.</p>
+      <p>Zum Zeitpunkt des 05.12.2026 sind uns keine nicht-barrierefreien Inhalte bekannt. Sollte Ihnen dennoch die Navigation auf unserer Website erschwert sein, bitten wir Sie unverzüglich <a href="kontakt.html">Kontakt</a> mit uns aufzunehmen und dieses Problem zu melden. Wir appellieren ebenfalls, Verbesserungsvorschläge und Feedback bezüglich der Barrierefreiheit uns zukommen zu lassen.</p>
     </section>
 
     <section>
@@ -48,23 +51,28 @@
       <p>Die Kontaktaufnahme mit unserem Team erfolgt durch die folgende Mail: <a href="mailto:support@assistancy.at">support@assistancy.at</a>. Falls Ihre Mail erfolgreich bei uns eingelangt ist, bekommen Sie eine Bestätigung und eine baldige Antwort innerhalb von zwei Monaten. Für mehr Infos zur Kontaktaufnahme, schauen Sie weiter im <a href="impressum.html">Impressum</a>.</p>
     </section>
 
-   <section>
+    <section>
       <h2>5. Durchsetzungsverfahren und Marktüberwachung</h2>
-      <p>Wenn Sie nach der zweim onatigen Frist nach dem Abschicken Ihrer Anfrage keine Antwort oder keine zufriedenstellende Antwort erhalten, besteht für Sie die Möglichkeit, ein Beschwerdeverfahren einzuleiten. Die zuständige Ansprechstelle ist das Sozialministerium. Weitere Infos zur Barrierefreiheitserklärung finden Sie auf der Website der <a href="https://www.ffg.at">Österreichischen Forschungsförderungsgesellschaft (FFG)</a>.</p>
+      <p>Wenn Sie nach der zweimonatigen Frist nach dem Abschicken Ihrer Anfrage keine Antwort oder keine zufriedenstellende Antwort erhalten, besteht für Sie die Möglichkeit, ein Beschwerdeverfahren einzuleiten. Die zuständige Ansprechstelle ist das Sozialministerium. Weitere Infos zur Barrierefreiheitserklärung finden Sie auf der Website der <a href="https://www.ffg.at">Österreichischen Forschungsförderungsgesellschaft (FFG)</a>.</p>
     </section>
   </main>
 
   <footer>
-    <nav aria-label="Rechtliche Informationen">
-      <ul>
-        <li><a href="barrierefreiheit.html" aria-current="page">Barrierefreiheit</a></li>
-        <li><a href="urheberrecht.html">Urheberrecht</a></li>
-        <li><a href="lizenz.html">Lizenz</a></li>
-        <li><a href="datenschutz.html">Datenschutz</a></li>
-        <li><a href="impressum.html">Impressum</a></li>
-        <li><a href="kontakt.html">Kontakt</a></li>
-      </ul>
-    </nav>
+    <div class="footer-inner">
+      <a href="index.html" class="footer-brand" aria-label="Assistancy – Zur Startseite">
+        <img src="ALogo.png" alt="" class="footer-logo" width="54" height="54">
+      </a>
+      <nav aria-label="Rechtliche Informationen">
+        <ul>
+          <li><a href="barrierefreiheit.html" aria-current="page">Barrierefreiheit</a></li>
+          <li><a href="urheberrecht.html">Urheberrecht</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
   </footer>
 
 </body>
