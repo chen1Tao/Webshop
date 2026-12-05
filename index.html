@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistancy – Planungssicher durch dein Studium</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Direkt zum Hauptinhalt springen</a>
+
+  <header>
+    <a href="index.html" class="brand">Assistancy</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#download">Download</a></li>
+        <li><button type="button" id="signin-btn" class="btn-outline">Sign in</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <p id="auth-status" class="status-banner" role="status" aria-live="polite" hidden></p>
+
+    <section class="hero">
+      <h1>Planungssicher durch dein Studium</h1>
+      <p>
+        Assistancy ist eine Desktop-App, die Studenten ermöglicht, alle Termine und Fristen im Überblick zu behalten,
+        Semester vorauszuplanen und vieles mehr. Wir importieren die benötigten Kalenderdaten aus deinem Uni-Portal
+        (TISS) und deiner Lernplattform (TUWEL) und fassen das Wichtigste übersichtlich für dich zusammen.
+      </p>
+      <p class="disclaimer">
+        Hinweis: Assistancy agiert als unabhängige Desktop-App und steht in keiner Verbindung zur TU Wien.
+      </p>
+      <a href="#download" class="btn-primary">Desktop-App herunterladen</a>
+      <img src="images/app-vorschau.png" alt="Vorschau der Assistancy Desktop-App mit Assignment-Kalender, Exam-Reminder und ECTS-Semester-Planer">
+    </section>
+
+    <section>
+      <h2>Was kann Assistancy?</h2>
+      <ul>
+        <li><strong>Assignment-Kalender:</strong> Automatisierte Synchronisation deiner Abgabefristen. So weißt du immer genau, was noch zu erledigen ist.</li>
+        <li><strong>Exam-Reminder & -Preparation:</strong> Ein individuell anpassbares Tool, das dich rechtzeitig an deine Tests und Klausuren erinnert und dich strukturiert bei der Prüfungsvorbereitung unterstützt.</li>
+        <li><strong>ECTS- & Semester-Planer (Pro):</strong> Eine klare Übersicht über deinen gesamten Studienfortschritt sowie deine absolvierten und noch offenen ECTS-Punkte.</li>
+        <li><strong>Automatischer Kursplaner (Pro):</strong> Ein Tool, das einen Semesterplan genau nach deinen Wünschen generiert. Keine Vorlesungen um 8 Uhr morgens? Kein Problem.</li>
+      </ul>
+    </section>
+
+    <section id="download">
+      <h2>Download & Lizenzen</h2>
+      <p>
+        Lade die Desktop-App kostenlos für Windows, macOS oder Linux herunter und melde dich mit deinem Assistancy-Konto an.
+        Nach dem Upgrade auf <strong>Pro</strong> werden die erweiterten Planungsfunktionen automatisch in deiner App freigeschaltet.
+      </p>
+
+      <div class="pricing-grid">
+        <article class="card">
+          <h3>Assistancy Free</h3>
+          <p class="price">0,00 € <span>dauerhaft kostenlos</span></p>
+          <ul>
+            <li>Desktop-App Download (1 Gerät)</li>
+            <li>Assignment-Kalender mit Grafiken</li>
+            <li>Exam-Reminder & -Preparation</li>
+          </ul>
+          <button type="button" class="btn-outline" data-plan="Assistancy Free (Desktop-Installer)">Kostenlos downloaden</button>
+        </article>
+
+        <article class="card card-featured">
+          <h3>Assistancy Pro</h3>
+          <p class="price">9,99 € <span>Einmalkauf inkl. 20 % USt.</span></p>
+          <ul>
+            <li>Alle Funktionen aus Assistancy Free</li>
+            <li>ECTS- & Semester-Planer</li>
+            <li>Automatischer Kursplaner</li>
+            <li>Konto-Freischaltung für bis zu 2 Geräte</li>
+          </ul>
+          <button type="button" class="btn-primary" data-plan="Assistancy Pro (Konto-Upgrade)">Pro-Lizenz kaufen</button>
+        </article>
+      </div>
+
+      <p id="shop-status" class="status-text" role="status" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <h2>Vermarktung & Vertrieb</h2>
+      <p>
+        Assistancy setzt auf ein <strong>Freemium-Modell (Product-Led Growth)</strong>: Die kostenlose Basisversion deckt den akuten
+        Alltagsbedarf während des Semesters ab und verbreitet sich organisch über Lerngruppen. Pünktlich zum Semesterstart
+        (Oktober und März) informieren Kurzvideos auf Social Media sowie Kooperationen mit Studienvertretungen über den
+        automatischen ECTS- und Kursplaner der Pro-Version.
+      </p>
+    </section>
+  </main>
+
+  <aside id="cookie-banner" aria-label="Cookie-Einstellungen">
+    <p>Wir verwenden technisch notwendige Cookies zur Verwaltung deiner Anmeldung und des Warenkorbs.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn-outline" data-cookie="necessary">Nur notwendige</button>
+      <button type="button" class="btn-primary" data-cookie="all">Alle akzeptieren</button>
+    </div>
+  </aside>
+
+  <footer>
+    <nav aria-label="Rechtliche Informationen">
+      <ul>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="urheberrecht.html">Urheberrecht</a></li>
+        <li><a href="lizenz.html">Lizenz</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="impressum.html">Impressum</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
