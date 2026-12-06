@@ -18,12 +18,43 @@ if (signInBtn && authStatus) {
 }
 
 const shopStatus = document.getElementById("shop-status");
-document.querySelectorAll("[data-plan]").forEach((button) => {
-  button.addEventListener("click", () => {
-    const plan = button.getAttribute("data-plan");
-    shopStatus.textContent = `Aktion gestartet: „${plan}“ (Mock-Vorgang im Webshop simuliert).`;
+const clickwrapDialog = document.getElementById("clickwrap-dialog");
+const clickwrapForm = document.getElementById("clickwrap-form");
+const clickwrapPlanInfo = document.getElementById("clickwrap-plan-info");
+const clickwrapCheckbox = document.getElementById("clickwrap-checkbox");
+const clickwrapConfirm = document.getElementById("clickwrap-confirm");
+const clickwrapCancel = document.getElementById("clickwrap-cancel");
+let selectedPlan = "";
+
+if (clickwrapDialog && shopStatus) {
+  document.querySelectorAll("[data-plan]").forEach((button) => {
+    button.addEventListener("click", () => {
+      selectedPlan = button.getAttribute("data-plan");
+      clickwrapPlanInfo.textContent = `Ausgewählte Option: ${selectedPlan}`;
+      clickwrapCheckbox.checked = false;
+      clickwrapConfirm.disabled = true;
+      clickwrapDialog.showModal();
+    });
   });
-});
+
+  clickwrapCheckbox.addEventListener("change", () => {
+    clickwrapConfirm.disabled = !clickwrapCheckbox.checked;
+  });
+
+  clickwrapCancel.addEventListener("click", () => {
+    clickwrapDialog.close();
+  });
+
+  clickwrapDialog.addEventListener("click", (event) => {
+    if (event.target === clickwrapDialog) {
+      clickwrapDialog.close();
+    }
+  });
+
+  clickwrapForm.addEventListener("submit", () => {
+    shopStatus.textContent = `Lizenzbedingungen akzeptiert – Aktion gestartet: „${selectedPlan}“ (Mock-Vorgang im Webshop simuliert).`;
+  });
+}
 
 const cookieBanner = document.getElementById("cookie-banner");
 document.querySelectorAll("[data-cookie]").forEach((button) => {

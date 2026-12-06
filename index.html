@@ -87,6 +87,23 @@
 
       <p id="shop-status" class="status-text" role="status" aria-live="polite"></p>
     </section>
+
+    <dialog id="clickwrap-dialog" aria-labelledby="clickwrap-title">
+      <form method="dialog" id="clickwrap-form">
+        <h3 id="clickwrap-title">Lizenzbedingungen akzeptieren</h3>
+        <p id="clickwrap-plan-info"></p>
+        <label class="checkbox-label">
+          <input type="checkbox" id="clickwrap-checkbox">
+          <span>
+            Ich stimme hiermit zu, die <a href="lizenz.html">Lizenzbedingungen</a> gelesen zu haben, und bin mir bewusst, welche Rechte mir nach dem Erwerb der Lizenzen zustehen.
+          </span>
+        </label>
+        <div class="dialog-actions">
+          <button type="button" id="clickwrap-cancel" class="btn-outline">Abbrechen</button>
+          <button type="submit" id="clickwrap-confirm" class="btn-primary" disabled>Fortfahren</button>
+        </div>
+      </form>
+    </dialog>
   </main>
 
   <aside id="cookie-banner" aria-label="Cookie-Einstellungen">
